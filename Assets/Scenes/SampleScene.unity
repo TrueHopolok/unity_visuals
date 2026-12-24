@@ -2804,6 +2804,39 @@ MonoBehaviour:
   startPos: {x: -6, y: 3}
   endPos: {x: 6, y: 3}
   duration: 5
+  curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.16386318
+      value: 0.9493609
+      inSlope: -2.8396566
+      outSlope: -2.8396566
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.10301761
+    - serializedVersion: 3
+      time: 1
+      value: 1.0047607
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!212 &1955412465
 SpriteRenderer:
   serializedVersion: 3
