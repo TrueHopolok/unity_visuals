@@ -19,4 +19,12 @@ public class Test : MonoBehaviour
 
         transform.position = Vector2.Lerp(startPos, endPos, curve.Evaluate(t / duration));
     }
+
+    void Update()
+    {
+        // for (int i = 0; i < 100; i++)
+        // {
+        //     Debug.Log("hello world!");
+        // }
+    }
 }
